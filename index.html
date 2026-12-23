@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="th">
 
@@ -11,6 +11,7 @@
 
 <body>
 
+    <!-- Header -->
     <header class="site-header">
         <a href="index.html" class="logo">ยืมคืนอุปกรณ์</a>
 
@@ -21,14 +22,32 @@
         </nav>
     </header>
 
+    <!-- Main Content -->
     <main class="container">
 
         <h1>อุปกรณ์ทั้งหมด</h1>
         <p>เลือกอุปกรณ์ที่ต้องการยืม สถานะสีเขียวคือยืมได้</p>
+
+        <!-- Search and Filter -->
         <div class="toolbar">
-            <input id="search" type="search" placeholder="ค้นหาชื่ออุปกรณ์...">
+
+            <input
+                id="search"
+                type="search"
+                placeholder="ค้นหาชื่ออุปกรณ์..."
+            >
+
+            <select id="category">
+                <option value="">ทุกหมวด</option>
+                10
+            </select>
+
+            <span id="summary" class="summary"></span>
+
         </div>
-        <section id="card-grid" class="card-grid"></section>
+
+        <!-- Equipment Cards -->
+        <section id="card-grid" class="card-grid">
 
             <article class="card">
                 <h2>กล้อง Canon EOS R50</h2>
@@ -70,9 +89,14 @@
 
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
         <p>Internet Programming · สัปดาห์ที่ 1</p>
     </footer>
+
+    <!-- JavaScript -->
     <script src="app.js"></script>
+
 </body>
 </html>
+```
